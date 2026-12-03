@@ -1,11 +1,11 @@
 {
-  "stars": 3197,
+  "stars": 3261,
   "contributors": [
     {
       "login": "snekxs",
       "avatar": "https://avatars.githubusercontent.com/u/26660858?v=4",
       "htmlUrl": "https://github.com/snekxs",
-      "total": 1526
+      "total": 1551
     },
     {
       "login": "jazzstack",
@@ -209,6 +209,12 @@
       "login": "qsxcv",
       "avatar": "https://avatars.githubusercontent.com/u/19379376?v=4",
       "htmlUrl": "https://github.com/qsxcv",
+      "total": 6
+    },
+    {
+      "login": "SusieeTheLinuxUser",
+      "avatar": "https://avatars.githubusercontent.com/u/96988330?v=4",
+      "htmlUrl": "https://github.com/SusieeTheLinuxUser",
       "total": 6
     },
     {
@@ -479,12 +485,6 @@
       "login": "Sunnybee",
       "avatar": null,
       "htmlUrl": null,
-      "total": 2
-    },
-    {
-      "login": "SusieeTheLinuxUser",
-      "avatar": "https://avatars.githubusercontent.com/u/96988330?v=4",
-      "htmlUrl": "https://github.com/SusieeTheLinuxUser",
       "total": 2
     },
     {
