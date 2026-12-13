@@ -1,11 +1,11 @@
 {
-  "stars": 3502,
+  "stars": 3516,
   "contributors": [
     {
       "login": "snekxs",
       "avatar": "https://avatars.githubusercontent.com/u/26660858?v=4",
       "htmlUrl": "https://github.com/snekxs",
-      "total": 1617
+      "total": 1628
     },
     {
       "login": "jazzstack",
@@ -17,7 +17,7 @@
       "login": "onyxhq-dev",
       "avatar": "https://avatars.githubusercontent.com/u/176524607?v=4",
       "htmlUrl": "https://github.com/onyxhq-dev",
-      "total": 218
+      "total": 227
     },
     {
       "login": "ydw1904",
@@ -158,6 +158,12 @@
       "total": 9
     },
     {
+      "login": "Kissshot-2003",
+      "avatar": "https://avatars.githubusercontent.com/u/311225363?v=4",
+      "htmlUrl": "https://github.com/Kissshot-2003",
+      "total": 9
+    },
+    {
       "login": "Rodtree",
       "avatar": "https://avatars.githubusercontent.com/u/128939911?v=4",
       "htmlUrl": "https://github.com/Rodtree",
@@ -203,12 +209,6 @@
       "login": "finnwasabi",
       "avatar": "https://avatars.githubusercontent.com/u/25961652?v=4",
       "htmlUrl": "https://github.com/finnwasabi",
-      "total": 7
-    },
-    {
-      "login": "Kissshot-2003",
-      "avatar": "https://avatars.githubusercontent.com/u/311225363?v=4",
-      "htmlUrl": "https://github.com/Kissshot-2003",
       "total": 7
     },
     {
@@ -294,6 +294,12 @@
       "avatar": "https://avatars.githubusercontent.com/u/45442189?v=4",
       "htmlUrl": "https://github.com/Xanglu",
       "total": 5
+    },
+    {
+      "login": "arvind2109",
+      "avatar": "https://avatars.githubusercontent.com/u/87494094?v=4",
+      "htmlUrl": "https://github.com/arvind2109",
+      "total": 4
     },
     {
       "login": "devyat009",
@@ -398,12 +404,6 @@
       "total": 3
     },
     {
-      "login": "arvind2109",
-      "avatar": "https://avatars.githubusercontent.com/u/87494094?v=4",
-      "htmlUrl": "https://github.com/arvind2109",
-      "total": 3
-    },
-    {
       "login": "Centralfire2112",
       "avatar": "https://avatars.githubusercontent.com/u/113206164?v=4",
       "htmlUrl": "https://github.com/Centralfire2112",
@@ -443,12 +443,6 @@
       "login": "EndzE",
       "avatar": "https://avatars.githubusercontent.com/u/52989693?v=4",
       "htmlUrl": "https://github.com/EndzE",
-      "total": 3
-    },
-    {
-      "login": "Grohden",
-      "avatar": "https://avatars.githubusercontent.com/u/7496871?v=4",
-      "htmlUrl": "https://github.com/Grohden",
       "total": 3
     },
     {
@@ -524,18 +518,6 @@
       "total": 2
     },
     {
-      "login": "D3anDark",
-      "avatar": "https://avatars.githubusercontent.com/u/93433446?v=4",
-      "htmlUrl": "https://github.com/D3anDark",
-      "total": 2
-    },
-    {
-      "login": "DonatasIk",
-      "avatar": "https://avatars.githubusercontent.com/u/168377905?v=4",
-      "htmlUrl": "https://github.com/DonatasIk",
-      "total": 2
-    },
-    {
       "login": "eichiiiwastaken",
       "avatar": "https://avatars.githubusercontent.com/u/94355609?v=4",
       "htmlUrl": "https://github.com/eichiiiwastaken",
@@ -551,6 +533,12 @@
       "login": "FormunaGit",
       "avatar": "https://avatars.githubusercontent.com/u/108485174?v=4",
       "htmlUrl": "https://github.com/FormunaGit",
+      "total": 2
+    },
+    {
+      "login": "Grohden",
+      "avatar": "https://avatars.githubusercontent.com/u/7496871?v=4",
+      "htmlUrl": "https://github.com/Grohden",
       "total": 2
     },
     {
@@ -722,6 +710,12 @@
       "total": 2
     },
     {
+      "login": "404WorldDomination",
+      "avatar": "https://avatars.githubusercontent.com/u/347170012?v=4",
+      "htmlUrl": "https://github.com/404WorldDomination",
+      "total": 1
+    },
+    {
       "login": "AntiParty",
       "avatar": "https://avatars.githubusercontent.com/u/75674175?v=4",
       "htmlUrl": "https://github.com/AntiParty",
@@ -734,15 +728,21 @@
       "total": 1
     },
     {
-      "login": "Bruce Moriarty",
-      "avatar": null,
-      "htmlUrl": null,
+      "login": "Bl4ckspell7",
+      "avatar": "https://avatars.githubusercontent.com/u/37956564?v=4",
+      "htmlUrl": "https://github.com/Bl4ckspell7",
       "total": 1
     },
     {
-      "login": "chicco-carone",
-      "avatar": "https://avatars.githubusercontent.com/u/66080458?v=4",
-      "htmlUrl": "https://github.com/chicco-carone",
+      "login": "blnwe",
+      "avatar": "https://avatars.githubusercontent.com/u/136564717?v=4",
+      "htmlUrl": "https://github.com/blnwe",
+      "total": 1
+    },
+    {
+      "login": "Bruce Moriarty",
+      "avatar": null,
+      "htmlUrl": null,
       "total": 1
     },
     {
@@ -752,9 +752,21 @@
       "total": 1
     },
     {
+      "login": "D3anDark",
+      "avatar": "https://avatars.githubusercontent.com/u/93433446?v=4",
+      "htmlUrl": "https://github.com/D3anDark",
+      "total": 1
+    },
+    {
       "login": "DeLuke84",
       "avatar": "https://avatars.githubusercontent.com/u/34985148?v=4",
       "htmlUrl": "https://github.com/DeLuke84",
+      "total": 1
+    },
+    {
+      "login": "DonatasIk",
+      "avatar": "https://avatars.githubusercontent.com/u/168377905?v=4",
+      "htmlUrl": "https://github.com/DonatasIk",
       "total": 1
     },
     {
@@ -797,6 +809,12 @@
       "login": "jus-kim",
       "avatar": "https://avatars.githubusercontent.com/u/120619077?v=4",
       "htmlUrl": "https://github.com/jus-kim",
+      "total": 1
+    },
+    {
+      "login": "KNN-07",
+      "avatar": "https://avatars.githubusercontent.com/u/55886589?v=4",
+      "htmlUrl": "https://github.com/KNN-07",
       "total": 1
     },
     {
