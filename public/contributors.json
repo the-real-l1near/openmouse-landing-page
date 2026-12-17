@@ -1,11 +1,11 @@
 {
-  "stars": 3601,
+  "stars": 3608,
   "contributors": [
     {
       "login": "snekxs",
       "avatar": "https://avatars.githubusercontent.com/u/26660858?v=4",
       "htmlUrl": "https://github.com/snekxs",
-      "total": 1646
+      "total": 1647
     },
     {
       "login": "jazzstack",
@@ -17,7 +17,7 @@
       "login": "onyxhq-dev",
       "avatar": "https://avatars.githubusercontent.com/u/176524607?v=4",
       "htmlUrl": "https://github.com/onyxhq-dev",
-      "total": 256
+      "total": 257
     },
     {
       "login": "ydw1904",
@@ -698,9 +698,9 @@
       "total": 2
     },
     {
-      "login": "Vantesh",
-      "avatar": "https://avatars.githubusercontent.com/u/121645908?v=4",
-      "htmlUrl": "https://github.com/Vantesh",
+      "login": "umarhamzy",
+      "avatar": "https://avatars.githubusercontent.com/u/138566943?v=4",
+      "htmlUrl": "https://github.com/umarhamzy",
       "total": 2
     },
     {
@@ -818,12 +818,6 @@
       "total": 1
     },
     {
-      "login": "its-benjamin",
-      "avatar": "https://avatars.githubusercontent.com/u/118074832?v=4",
-      "htmlUrl": "https://github.com/its-benjamin",
-      "total": 1
-    },
-    {
       "login": "its-DomeE",
       "avatar": "https://avatars.githubusercontent.com/u/57755160?v=4",
       "htmlUrl": "https://github.com/its-DomeE",
@@ -833,6 +827,12 @@
       "login": "javinnav",
       "avatar": "https://avatars.githubusercontent.com/u/208487801?v=4",
       "htmlUrl": "https://github.com/javinnav",
+      "total": 1
+    },
+    {
+      "login": "joaofaria",
+      "avatar": "https://avatars.githubusercontent.com/u/82129685?v=4",
+      "htmlUrl": "https://github.com/joaofaria",
       "total": 1
     },
     {
@@ -962,15 +962,15 @@
       "total": 1
     },
     {
-      "login": "umarhamzy",
-      "avatar": "https://avatars.githubusercontent.com/u/138566943?v=4",
-      "htmlUrl": "https://github.com/umarhamzy",
-      "total": 1
-    },
-    {
       "login": "user-vtp2",
       "avatar": "https://avatars.githubusercontent.com/u/142526651?v=4",
       "htmlUrl": "https://github.com/user-vtp2",
+      "total": 1
+    },
+    {
+      "login": "Vantesh",
+      "avatar": "https://avatars.githubusercontent.com/u/121645908?v=4",
+      "htmlUrl": "https://github.com/Vantesh",
       "total": 1
     },
     {
